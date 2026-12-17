@@ -9,8 +9,10 @@ binding = "ASSETS"
 
 [[kv_namespaces]]
 binding = "KV"
+id = "a56fbdb75e1843608cf5051205e8901c"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "ai-relay"
+database_id = "5d4950be-79bf-474f-94ee-4a540535f766"
 migrations_dir = "migrations"
